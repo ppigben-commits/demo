@@ -1,0 +1,216 @@
+{
+  "last_updated": "2025-11-11T17:22:00Z",
+  "currency": "RUB",
+  "complexes": [
+    {
+      "id": "g001",
+      "name": "ЖК 'Горизонт'",
+      "location": "Москва, ЗАО",
+      "status": "Сдан",
+      "apartments": [
+        {
+          "type": "Студия",
+          "area_sqm": 28.5,
+          "price_min": 9800000
+        },
+        {
+          "type": "1-комнатная",
+          "area_sqm": 42.0,
+          "price_min": 14100000
+        },
+        {
+          "type": "2-комнатная",
+          "area_sqm": 61.0,
+          "price_min": 19500000
+        }
+      ]
+    },
+    {
+      "id": "p002",
+      "name": "ЖК 'Панорама'",
+      "location": "Санкт-Петербург, Центр",
+      "status": "Строится",
+      "apartments": [
+        {
+          "type": "1-комнатная",
+          "area_sqm": 45.0,
+          "price_min": 12000000
+        },
+        {
+          "type": "2-комнатная",
+          "area_sqm": 70.0,
+          "price_min": 18500000
+        },
+        {
+          "type": "3-комнатная",
+          "area_sqm": 95.0,
+          "price_min": 25000000
+        }
+      ]
+    },
+    {
+      "id": "s003",
+      "name": "ЖК 'Солнечный Город'",
+      "location": "Краснодар",
+      "status": "Сдан",
+      "apartments": [
+        {
+          "type": "Студия",
+          "area_sqm": 25.0,
+          "price_min": 4500000
+        },
+        {
+          "type": "1-комнатная",
+          "area_sqm": 39.0,
+          "price_min": 6100000
+        },
+        {
+          "type": "2-комнатная",
+          "area_sqm": 58.0,
+          "price_min": 8200000
+        }
+      ]
+    },
+    {
+      "id": "u004",
+      "name": "ЖК 'Уральский'",
+      "location": "Екатеринбург",
+      "status": "Строится",
+      "apartments": [
+        {
+          "type": "2-комнатная",
+          "area_sqm": 65.0,
+          "price_min": 7800000
+        },
+        {
+          "type": "3-комнатная",
+          "area_sqm": 88.0,
+          "price_min": 10500000
+        },
+        {
+          "type": "4-комнатная",
+          "area_sqm": 110.0,
+          "price_min": 14000000
+        }
+      ]
+    },
+    {
+      "id": "v005",
+      "name": "ЖК 'Видный'",
+      "location": "Новосибирск",
+      "status": "Сдан",
+      "apartments": [
+        {
+          "type": "Студия",
+          "area_sqm": 29.0,
+          "price_min": 3900000
+        },
+        {
+          "type": "1-комнатная",
+          "area_sqm": 41.0,
+          "price_min": 5300000
+        }
+      ]
+    },
+    {
+      "id": "r006",
+      "name": "ЖК 'Речной'",
+      "location": "Казань",
+      "status": "Сдан",
+      "apartments": [
+        {
+          "type": "1-комнатная",
+          "area_sqm": 43.0,
+          "price_min": 7100000
+        },
+        {
+          "type": "3-комнатная",
+          "area_sqm": 92.0,
+          "price_min": 13500000
+        }
+      ]
+    },
+    {
+      "id": "m007",
+      "name": "ЖК 'Морской'",
+      "location": "Сочи",
+      "status": "Сдан",
+      "apartments": [
+        {
+          "type": "Студия",
+          "area_sqm": 32.0,
+          "price_min": 11000000
+        },
+        {
+          "type": "2-комнатная",
+          "area_sqm": 60.0,
+          "price_min": 19000000
+        }
+      ]
+    },
+    {
+      "id": "a008",
+      "name": "ЖК 'Атмосфера'",
+      "location": "Москва, СВАО",
+      "status": "Строится",
+      "apartments": [
+        {
+          "type": "1-комнатная",
+          "area_sqm": 48.0,
+          "price_min": 16000000
+        },
+        {
+          "type": "2-комнатная",
+          "area_sqm": 72.0,
+          "price_min": 22000000
+        },
+        {
+          "type": "3-комнатная",
+          "area_sqm": 98.0,
+          "price_min": 29000000
+        }
+      ]
+    },
+    {
+      "id": "l009",
+      "name": "ЖК 'Лесной'",
+      "location": "Тюмень",
+      "status": "Сдан",
+      "apartments": [
+        {
+          "type": "2-комнатная",
+          "area_sqm": 63.0,
+          "price_min": 6900000
+        },
+        {
+          "type": "3-комнатная",
+          "area_sqm": 85.0,
+          "price_min": 9100000
+        }
+      ]
+    },
+    {
+      "id": "n010",
+      "name": "ЖК 'Новая Высота'",
+      "location": "Санкт-Петербург, Приморский",
+      "status": "Строится",
+      "apartments": [
+        {
+          "type": "Студия",
+          "area_sqm": 27.0,
+          "price_min": 7500000
+        },
+        {
+          "type": "1-комнатная",
+          "area_sqm": 40.0,
+          "price_min": 10200000
+        },
+        {
+          "type": "4-комнатная",
+          "area_sqm": 105.0,
+          "price_min": 21000000
+        }
+      ]
+    }
+  ]
+}
